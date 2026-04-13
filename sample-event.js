@@ -1,0 +1,1 @@
+{  "Records": [    {      "s3": {        "bucket": {          "name": "polly-input-text-files"        },        "object": {          "key": "example.txt"        }      }    }  ]}
